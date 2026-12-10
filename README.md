@@ -1,66 +1,65 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:171721,100:51456b&height=155&section=header&text=Gujjeti%20Tejaswini&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=SOFTWARE%20%2F%20ENGINEERING&descSize=13&descAlignY=78" alt="Gujjeti Tejaswini — Software Engineering" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3200&pause=1100&color=A89ACD&center=true&vCenter=true&width=430&lines=Python+Full-Stack+Developer;Interfaces.+APIs.+Data.;Building+software+for+real+needs." alt="Python Full-Stack Developer" />Portfolio   /   LinkedIn   /   Email
-
-HYDERABAD, INDIA   ·   2026 CSE (IoT) GRADUATE
-</div>01 — Engineering profile
-I build full-stack applications that turn everyday problems into practical digital workflows. My interests lie in responsive interfaces, secure REST APIs and reliable data management.
-  INTERFACE          APPLICATION          PERSISTENCE
-  React.js     ───►  Django REST    ───►  PostgreSQL
-  HTML / CSS   ◄───  JSON APIs      ◄───  Neon / MySQL
-                     JWT / CSRF
-02 — Selected builds
-<table>
-<tr><td width="12%" align="center"><h2>01</h2></td><td>
-<h3>CampusConnect</h3>
-<p><em>Student exchange, without sharing personal contact details.</em></p>
-<p>Student profiles, item requests, private messaging and participant-based access control.</p>
-<code>React</code> <code>DRF</code> <code>JWT</code> <code>Neon PostgreSQL</code><br/><br/>
-<a href="https://campus-connect-tan-three.vercel.app/">Live application ↗</a> · <a href="https://github.com/Tejaswini-Gujjeti/CampusConnect">Source code ↗</a>
-</td></tr>
-<tr><td align="center"><h2>02</h2></td><td>
-<h3>TailorDesk</h3>
-<p><em>Replacing paper-based tailoring records with a digital workspace.</em></p>
-<p>Customer records, measurements, stitching orders, payment tracking and user-specific data access.</p>
-<code>React</code> <code>Django</code> <code>PostgreSQL</code> <code>CSRF</code><br/><br/>
-<a href="https://tailor-desk-six.vercel.app">Live application ↗</a> · <a href="https://github.com/Tejaswini-Gujjeti/TailorDesk">Source code ↗</a>
-</td></tr>
-<tr><td align="center"><h2>03</h2></td><td>
-<h3>Job Application Tracker</h3>
-<p><em>A personal workspace for organizing the job search.</em></p>
-<p>Application stages, CRUD, search, filters, sorting and persistent resume storage.</p>
-<code>React</code> <code>JavaScript</code> <code>LocalStorage</code> <code>IndexedDB</code><br/><br/>
-<a href="https://tejaswini-gujjeti.github.io/job-application-tracker/">Live application ↗</a> · <a href="https://github.com/Tejaswini-Gujjeti/job-application-tracker">Source code ↗</a>
-</td></tr>
-</table>03 — Toolkit
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:334155&height=210&section=header&text=Tejaswini%20Gujjeti&fontSize=42&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=From%20ideas%20to%20working%20software&descAlignY=60&descSize=16" alt="Tejaswini Gujjeti" />
+  <a href="https://github.com/Tejaswini-Gujjeti"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1200&color=94A3B8&center=true&vCenter=true&width=650&lines=Python+Full-Stack+Developer;Building+with+Django+and+React;Designing+APIs.+Solving+real+problems." alt="Developer introduction" /></a>
+  <br/>
+  <a href="https://tejaswinigujjetiportfolio-xmic.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/tejaswini-gujjeti/"><img src="https://img.shields.io/badge/LINKEDIN-334155?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</div>01 / Behind the code
+I am a Computer Science graduate and Python full-stack developer who enjoys turning everyday problems into practical web applications. My focus is on clean interfaces, secure APIs and reliable data management.
+class Developer:
+    role = "Python Full-Stack Developer"
+    location = "Hyderabad, India"
+    education = "B.Tech — CSE (IoT), 2026"
+    experience = "Infosys Springboard — Web Development Intern"
+    interests = ["Backend Engineering", "Full-Stack Development", "GenAI"]
+    mindset = "Build. Understand. Improve. Repeat."
+02 / Engineering toolkit
 Layer	Technologies
-Languages	Python · JavaScript (ES6+) · Core Java · SQL
-Interface	React.js · HTML5 · CSS3
-Application	Django · Django REST Framework · REST APIs · JWT
-Data	PostgreSQL · MySQL
-Delivery	Git · GitHub · Postman · VS Code · Vercel · Render · Neon
-Exploring	Generative AI · LLM basics · Machine learning fundamentals
+Languages	<img src="https://skillicons.dev/icons?i=py,js,java&theme=dark" alt="Python, JavaScript, Java" />
+Frontend	<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" alt="React, HTML, CSS" />
+Backend	<img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django" />   Django REST Framework · REST APIs · JWT
+Databases	<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="PostgreSQL, MySQL, SQLite" />
+Workflow	<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Vercel" />   Render
+Exploring	Generative AI · LLM fundamentals · Prompt engineering
 
 
+03 / Selected work
+Software is most meaningful when it solves a problem someone actually has.
+
+<table>
+<tr><td width="50%" valign="top">
+<h3>01 — CampusConnect</h3>
+A student exchange platform with private in-app messaging, item requests and JWT authentication.<br/><br/>
+<code>React</code> <code>Django REST</code> <code>PostgreSQL</code><br/><br/>
+<a href="https://campus-connect-tan-three.vercel.app/">Live application ↗</a> · <a href="https://github.com/Tejaswini-Gujjeti/CampusConnect">Source ↗</a>
+</td><td width="50%" valign="top">
+<h3>02 — TailorDesk</h3>
+A digital workspace inspired by a real tailoring business, managing customers, measurements, orders and payments.<br/><br/>
+<code>React</code> <code>Django REST</code> <code>PostgreSQL</code><br/><br/>
+<a href="https://tailor-desk-six.vercel.app/">Live application ↗</a>
+</td></tr>
+<tr><td valign="top">
+<h3>03 — Job Application Tracker</h3>
+A personal productivity application for managing job applications, interview stages and resumes.<br/><br/>
+<code>React</code> <code>LocalStorage</code> <code>IndexedDB</code>
+</td><td valign="top">
+<h3>04 — TeamSync</h3>
+A team collaboration platform developed during my Infosys Springboard internship, with task management and team communication.<br/><br/>
+<code>React</code> <code>Node.js</code> <code>MongoDB</code>
+</td></tr>
+</table>04 / Development activity
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,js,java,react,html,css,django,postgres,mysql,git,postman,vercel&perline=6" alt="Development toolkit" />
-</div>04 — Experience & education
-Infosys Springboard — Web Development Intern
-FEB 2025 — APR 2025
-
-Contributed to TeamSync, a team collaboration platform. Designed Figma prototypes, implemented responsive React interfaces and supported UI testing and collaborative development with Git and GitHub.
-
-Malla Reddy Engineering College for Women (Autonomous)
-B.Tech · Computer Science and Engineering (IoT) · 2022–2026
-CGPA: 9.20 / 10
-05 — Development activity
-<div align="center">
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tejaswini-Gujjeti&bg_color=171721&color=c8bfdf&line=a89acd&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity" />
-</div><!-- After the snake workflow succeeds, remove the comment markers around the picture below.
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tejaswini-Gujjeti&bg_color=111827&color=cbd5e1&line=7dd3fc&point=f8fafc&area=true&hide_border=true&custom_title=Development%20Activity" alt="GitHub activity graph" />
+</div><!-- CONTRIBUTION_SNAKE: Enable the included workflow before uncommenting.
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/github-contribution-grid-snake-dark.svg" />
-  <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/github-snake-dark.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/github-snake.svg" />
 </picture>
---><div align="center">
-<sub>OPEN TO SOFTWARE ENGINEERING & FULL-STACK DEVELOPMENT OPPORTUNITIES</sub>
-<br/><br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:51456b,100:171721&height=12&section=footer" alt="" />
+-->05 / What's next
+Currently focused on deepening my Django and REST API expertise, building maintainable full-stack applications and exploring practical AI integrations.
+
+Open to entry-level software engineering and full-stack development opportunities.
+<div align="center">
+  <sub>Curiosity drives the learning. Real problems drive the building.</sub>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:334155,100:111827&height=90&section=footer" alt="Footer" />
 </div>
