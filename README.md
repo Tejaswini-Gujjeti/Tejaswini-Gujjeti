@@ -75,13 +75,16 @@ Gold Badge in Java on HackerRank · TalTalks volunteer at T-Hub
 
 ## 05 / Development activity
 
-<p align="center"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=Tejaswini-Gujjeti&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" /> <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejaswini-Gujjeti&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Repository language distribution" /></p>
-<p align="center"><img src="https://streak-stats.demolab.com/?user=Tejaswini-Gujjeti&amp;theme=transparent&amp;hide_border=true" alt="Contribution streak" /></p>
-<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tejaswini-Gujjeti&amp;bg_color=10121b&amp;color=c4b5fd&amp;line=a78bfa&amp;point=f1f0f8&amp;hide_border=true" alt="GitHub activity graph" /></p>
+### Contribution Animation
 
-<!-- After the snake workflow succeeds, remove the comment markers surrounding the picture below.
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake-dark.svg" />
+  <img width="100%"
+    alt="GitHub contribution snake"
+    src="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake.svg" />
+</picture>
+efers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake-dark.svg" />
   <img width="100%" alt="Animated GitHub contributions" src="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake.svg" />
 </picture>
 -->
