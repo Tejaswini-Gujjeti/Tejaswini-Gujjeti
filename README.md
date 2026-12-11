@@ -77,16 +77,18 @@ Gold Badge in Java on HackerRank · TalTalks volunteer at T-Hub
 
 ### Contribution Animation
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake-dark.svg" />
-  <img width="100%"
-    alt="GitHub contribution snake"
-    src="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake.svg" />
-</picture>
-efers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake-dark.svg" />
-  <img width="100%" alt="Animated GitHub contributions" src="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake.svg" />
-</picture>
--->
+## 05 / Development activity
 
-<img src="assets/footer.svg" width="100%" alt="Build with purpose. Learn continuously." />
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake.svg">
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake.svg" width="100%">
+</picture>
+
+</div>
+
+<div align="center">
+  <img src="assets/footer.svg" width="100%" alt="Footer">
+</div>
