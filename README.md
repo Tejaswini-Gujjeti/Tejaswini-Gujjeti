@@ -21,36 +21,36 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="assets/lens.svg" alt="RepoLens AI | react fastapi postgresql gemini"><br>
+<picture><source media="(max-width: 750px)" srcset="assets/lens-sm.svg"><img width="100%" src="assets/lens.svg" alt="RepoLens AI | react fastapi postgresql gemini"></picture><br>
 AI-powered GitHub repository intelligence using RAG.
 <p><a href="https://github.com/Tejaswini-Gujjeti/RepoLensAI"><img src="assets/github.svg" alt="GitHub"></a> <a href="https://repolens-ai-nu.vercel.app/"><img src="assets/demo.svg" alt="Live Demo"></a></p>
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="assets/desk.svg" alt="TailorDesk | react django postgresql neon"><br>
+<picture><source media="(max-width: 750px)" srcset="assets/desk-sm.svg"><img width="100%" src="assets/desk.svg" alt="TailorDesk | react django postgresql neon"></picture><br>
 Digitizing tailoring businesses and daily operations.
 <p><a href="https://github.com/Tejaswini-Gujjeti/TailorDesk"><img src="assets/github.svg" alt="GitHub"></a> <a href="https://tailor-desk-six.vercel.app/"><img src="assets/demo.svg" alt="Live Demo"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="assets/campus.svg" alt="CampusConnect | react django postgresql"><br>
+<picture><source media="(max-width: 750px)" srcset="assets/campus-sm.svg"><img width="100%" src="assets/campus.svg" alt="CampusConnect | react django postgresql"></picture><br>
 Connecting students through resource sharing.
 <p><a href="https://github.com/Tejaswini-Gujjeti/CampusConnect"><img src="assets/github.svg" alt="GitHub"></a> <a href="https://campus-connect-tan-three.vercel.app/"><img src="assets/demo.svg" alt="Live Demo"></a></p>
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="assets/team.svg" alt="TeamSync | react node express mongodb"><br>
+<picture><source media="(max-width: 750px)" srcset="assets/team-sm.svg"><img width="100%" src="assets/team.svg" alt="TeamSync | react node express mongodb"></picture><br>
 Simplifying team collaboration and task management.
 <p><em>Private internship project</em></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="assets/jobs.svg" alt="Job Application Tracker | react javascript"><br>
+<picture><source media="(max-width: 750px)" srcset="assets/jobs-sm.svg"><img width="100%" src="assets/jobs.svg" alt="Job Application Tracker | react javascript"></picture><br>
 Organizing applications and tracking career progress.
 <p><a href="https://github.com/Tejaswini-Gujjeti/job-application-tracker"><img src="assets/github.svg" alt="GitHub"></a> <a href="https://tejaswini-gujjeti.github.io/job-application-tracker/"><img src="assets/demo.svg" alt="Live Demo"></a></p>
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="assets/timeline.svg" alt="Experience and education: 2022 B.Tech CSE (IoT), 2025 Infosys Springboard Internship, 2026 Engineering Graduation">
+<picture><source media="(max-width: 750px)" srcset="assets/timeline-sm.svg"><img width="100%" src="assets/timeline.svg" alt="Experience and education: 2022 B.Tech CSE (IoT), 2025 Infosys Springboard Internship, 2026 Engineering Graduation"></picture>
 </td>
 </tr>
 </table>

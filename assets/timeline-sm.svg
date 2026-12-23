@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="500" viewBox="0 0 208 500" font-family="Verdana,sans-serif" fill="#F8FAFC">
+<defs>
+<linearGradient id="edge" x2="100%" y2="55%"><animate attributeName="x2" values="100%;35%;100%" dur="9s" repeatCount="indefinite"/><stop stop-color="#A855F7"/><stop offset=".55" stop-color="#6366F1"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<radialGradient id="light" cx="82%" r="72%"><animate attributeName="cx" values="82%;64%;82%" dur="16s" repeatCount="indefinite"/><stop stop-color="#382268"/><stop offset="1" stop-color="#0D1117"/></radialGradient>
+<linearGradient id="shine" spreadMethod="reflect" x1="-100%" x2="0%"><animate attributeName="x1" values="-100%;100%;100%" dur="10s" repeatCount="indefinite"/><animate attributeName="x2" values="0%;200%;200%" dur="10s" repeatCount="indefinite"/><stop stop-color="#F8FAFC"/><stop offset=".48" stop-color="#F8FAFC"/><stop offset=".57" stop-color="#8ceeff"/><stop offset=".66" stop-color="#F8FAFC"/></linearGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><animate attributeName="x" values="0;44" dur="18s" repeatCount="indefinite"/><path d="M44 0H0V44" stroke="#a5b4fc" stroke-opacity=".17" fill="none"/></pattern>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs><rect width="208" height="500" rx="14" fill="url(#light)"/><path d="M14 38V361" stroke="url(#edge)" stroke-width="3"/><g transform="translate(14 41)" fill="#22D3EE"><circle r="12" filter="url(#glow)"><animate attributeName="opacity" values=".35;.95;.35" dur="3s" repeatCount="indefinite"/></circle><circle r="6" fill="#a5f3fc"/></g><text x="32" y="49" font-size="24" fill="#67e8f9" font-weight="bold">2022</text>
+<text x="32" y="86" font-size="24" >B.Tech CSE</text>
+<text x="32" y="123" font-size="24" >(IoT)</text>
+<g transform="translate(14 154)" fill="#22D3EE"><circle r="12" filter="url(#glow)"><animate attributeName="opacity" values=".35;.95;.35" dur="3s" repeatCount="indefinite"/></circle><circle r="6" fill="#a5f3fc"/></g><text x="32" y="162" font-size="24" fill="#67e8f9" font-weight="bold">2025</text>
+<text x="32" y="199" font-size="24" >Infosys</text>
+<text x="32" y="236" font-size="24" >Springboard</text>
+<text x="32" y="273" font-size="24" >Internship</text>
+<g transform="translate(14 304)" fill="#22D3EE"><circle r="12" filter="url(#glow)"><animate attributeName="opacity" values=".35;.95;.35" dur="3s" repeatCount="indefinite"/></circle><circle r="6" fill="#a5f3fc"/></g><text x="32" y="312" font-size="24" fill="#67e8f9" font-weight="bold">2026</text>
+<text x="32" y="349" font-size="24" >Engineering</text>
+<text x="32" y="386" font-size="24" >Graduation</text>
+
+</svg>
