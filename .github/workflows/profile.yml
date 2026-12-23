@@ -1,0 +1,40 @@
+name: Refresh profile graphics
+on:
+  schedule:
+    - cron: '24 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/activity.py', '.github/workflows/profile.yml']
+
+permissions:
+  contents: write
+
+concurrency: profile-graphics
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render activity, streaks and 3D calendar
+        run: python3 .github/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?color_snake=#6634ce&color_dots=#e8edff,#bacbff,#819bff,#506ade,#098bb6
+            assets/snake-dark.svg?palette=github-dark&color_snake=#b79cff&color_dots=#222944,#4b4390,#645cdb,#419ee9,#46e2f4
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish changed graphics
+        run: |
+          git add assets/activity.svg assets/snake.svg assets/snake-dark.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh GitHub activity graphics"
+          git push origin HEAD:main

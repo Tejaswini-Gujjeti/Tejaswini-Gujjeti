@@ -1,94 +1,104 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Gujjeti Tejaswini — Python Full-Stack Developer" /></p>
-<p align="center"><a href="https://tejaswinigujjetiportfolio-xmic.vercel.app">Portfolio</a> · <a href="https://linkedin.com/in/tejaswini-gujjeti/">LinkedIn</a> · <a href="https://github.com/Tejaswini-Gujjeti">GitHub</a> · <a href="mailto:tejaswinigujjeti2005@gmail.com">Email</a></p>
+<img src="assets/header.svg" width="100%" alt="Tejaswini Gujjeti | Python Full Stack Developer">
 
-## 01 / The developer behind the code
+[![Portfolio](https://img.shields.io/badge/Portfolio-6641c1?style=for-the-badge)](https://tejaswinigujjetiportfolio-xmic.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-344bb1?style=for-the-badge)](https://linkedin.com/in/tejaswini-gujjeti) [![GitHub](https://img.shields.io/badge/GitHub-086887?style=for-the-badge)](https://github.com/Tejaswini-Gujjeti) [![Email](https://img.shields.io/badge/Email-6641c1?style=for-the-badge)](mailto:tejaswinigujjeti2005@gmail.com) [![Resume](https://img.shields.io/badge/Resume-344bb1?style=for-the-badge)](https://drive.google.com/file/d/10D59NqWkcRZlqCZJ8NfdhHZXVe5fqDfe/view?usp=sharing)
 
-I am a Computer Science and Engineering (IoT) graduate from Hyderabad, building practical web applications with Python, Django and React. I enjoy connecting responsive interfaces with secure APIs and reliable data storage, and turning everyday problems into useful software.
+<img align="right" width="19%" src="assets/profile.webp" alt="Tejaswini Gujjeti">
 
-`2026 Graduate` · `CGPA 9.20/10` · `Infosys Springboard Intern`
+## Python Full Stack Developer
 
-<img src="assets/divider.svg" width="100%" alt="" />
+I build applications for everyday work, from tracking a tailor’s orders to finding the code behind a feature. I’m especially interested in backend development, generative AI and retrieval-augmented generation (RAG).
 
-## 02 / How I build
+**2026 B.Tech CSE (IoT)** · CGPA 9.20/10<br>
+Malla Reddy Engineering College for Women · Hyderabad
 
-<img src="assets/architecture.svg" width="100%" alt="React client communicates through REST APIs with Django and PostgreSQL" />
+<br clear="right">
 
-| Engineering layer | Toolkit |
-| :--- | :--- |
-| Languages | Python · JavaScript (ES6+) · Core Java · SQL |
-| Interface | React.js · HTML5 · CSS3 |
-| Application | Django · Django REST Framework · REST APIs · JWT |
-| Data | PostgreSQL · MySQL |
-| AI foundations | Generative AI · LLM basics · Machine learning basics |
-| Workflow | Git · GitHub · VS Code · Postman |
-| Deployment | Vercel · Render · Neon |
+<img src="assets/divider.svg" width="100%" alt="">
 
-<img src="assets/divider.svg" width="100%" alt="" />
+## Featured projects
 
-## 03 / Selected engineering work
+### RepoLens AI
 
-### 01 — CampusConnect
-**Student exchange, without exchanging personal contact details.**
+<a href="https://repolens-ai-nu.vercel.app"><img align="right" width="34%" src="assets/lens.webp" alt="RepoLens AI preview"></a>
 
-A platform for students to discover and request items and communicate privately. Built student profiles, item management, JWT authentication and participant-based messaging permissions.
+Ask a question about a GitHub repository and follow the citations back to the source. RepoLens searches code chunks using Gemini embeddings stored in PostgreSQL.
 
-`React` `Python` `DRF` `PostgreSQL` `JWT` `Neon`
+![FastAPI](https://img.shields.io/badge/FastAPI-6641c1?style=flat-square) ![React](https://img.shields.io/badge/React-344bb1?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-086887?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-6641c1?style=flat-square)
 
-[Live application ↗](https://campus-connect-tan-three.vercel.app/) · [Source code ↗](https://github.com/Tejaswini-Gujjeti/CampusConnect)
+**[Live demo](https://repolens-ai-nu.vercel.app)** · [Source code](https://github.com/Tejaswini-Gujjeti/RepoLensAI)
 
-### 02 — TailorDesk
-**A digital workspace for tailoring businesses.**
+<br clear="right">
 
-Replaces manual records with customer management, measurements, stitching orders, payment tracking and balance calculations. Implements CSRF protection and user-specific data access.
+### TailorDesk
 
-`React` `Django REST` `PostgreSQL` `Vercel` `Render`
+<a href="https://tailor-desk-six.vercel.app"><img align="right" width="34%" src="assets/desk.webp" alt="TailorDesk preview"></a>
 
-[Live application ↗](https://tailor-desk-six.vercel.app) · [Source code ↗](https://github.com/Tejaswini-Gujjeti/TailorDesk)
+Tailors can look up a customer’s measurements, track stitching orders and see the balance due after each payment.
 
-### 03 — Job Application Tracker
-**A structured workspace for the job search.**
+![Django](https://img.shields.io/badge/Django-6641c1?style=flat-square) ![DRF](https://img.shields.io/badge/DRF-344bb1?style=flat-square) ![React](https://img.shields.io/badge/React-086887?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6641c1?style=flat-square)
 
-Tracks applications from Applied to Offer or Rejected, with CRUD, search, filtering, sorting and persistent browser storage for records and resumes.
+**[Live demo](https://tailor-desk-six.vercel.app)** · [Source code](https://github.com/Tejaswini-Gujjeti/TailorDesk)
 
-`React` `JavaScript` `LocalStorage` `IndexedDB`
+<br clear="right">
 
-[Live application ↗](https://tejaswini-gujjeti.github.io/job-application-tracker/) · [Source code ↗](https://github.com/Tejaswini-Gujjeti/job-application-tracker)
+### CampusConnect
 
-### 04 — TeamSync
-**A shared workspace for teams, admins and mentors.**
+<a href="https://campus-connect-tan-three.vercel.app"><img align="right" width="34%" src="assets/campus.webp" alt="CampusConnect preview"></a>
 
-Contributed responsive React interfaces, Figma prototypes and UI testing during my Infosys Springboard internship, using Git and GitHub for collaboration.
+Students can request items from classmates and arrange exchanges through private messages without sharing contact details.
 
-`React` `Figma` `Git` `GitHub`
+![React](https://img.shields.io/badge/React-6641c1?style=flat-square) ![DRF](https://img.shields.io/badge/DRF-344bb1?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-086887?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-6641c1?style=flat-square)
 
-<img src="assets/divider.svg" width="100%" alt="" />
+**[Live demo](https://campus-connect-tan-three.vercel.app)** · [Source code](https://github.com/Tejaswini-Gujjeti/CampusConnect)
 
-## 04 / Experience & education
+<br clear="right">
 
-**Infosys Springboard** — Web Development Intern  
-February – April 2025 · TeamSync · UI/UX · React development · Testing
+### TeamSync
 
-**Malla Reddy Engineering College for Women (Autonomous)**  
-B.Tech — Computer Science and Engineering (IoT), 2022–2026 · CGPA 9.20/10
+During my **Infosys Springboard internship**, I turned Figma prototypes into responsive React views for students, mentors and administrators. I tested and fixed interfaces for assigning tasks, tracking deadlines and messaging teammates.
 
-Gold Badge in Java on HackerRank · TalTalks volunteer at T-Hub
+![React](https://img.shields.io/badge/React-6641c1?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-344bb1?style=flat-square) ![Git](https://img.shields.io/badge/Git-086887?style=flat-square)
 
-## 05 / Development activity
+### Job Application Tracker
 
-### Contribution Animation
+<a href="https://tejaswini-gujjeti.github.io/job-application-tracker/"><img align="right" width="34%" src="assets/tracker.webp" alt="Job Application Tracker preview"></a>
 
-## 05 / Development activity
+Track applications from submission to offer, filter by status and keep résumés with the relevant applications in browser storage.
 
-<div align="center">
+![React](https://img.shields.io/badge/React-6641c1?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-344bb1?style=flat-square) ![IndexedDB](https://img.shields.io/badge/IndexedDB-086887?style=flat-square)
+
+**[Live demo](https://tejaswini-gujjeti.github.io/job-application-tracker/)** · [Source code](https://github.com/Tejaswini-Gujjeti/job-application-tracker)
+
+<br clear="right">
+
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<img src="assets/code.gif" width="84" align="right" alt="">
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | <img src="assets/frontend.svg" width="200" alt=""><br>React.js · JavaScript · HTML · CSS · Tailwind CSS |
+| **Backend** | <img src="assets/backend.svg" width="240" alt=""><br>Python · Django · DRF · FastAPI · Node.js · Express |
+| **Databases** | <img src="assets/data.svg" width="160" alt=""><br>PostgreSQL · MySQL · MongoDB · pgvector |
+| **AI** | <img src="assets/ai.svg" width="120" alt=""><br>Generative AI · RAG · Gemini API |
+| **Tools** | <img src="assets/tools.svg" width="160" alt=""><br>Git · GitHub · Postman · VS Code |
+| **Deployment** | <img src="assets/deploy.svg" width="120" alt=""><br>Vercel · Render · Neon |
+
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## GitHub activity
+
+<img src="assets/activity.svg" width="100%" alt="Public GitHub statistics, weekly activity, 3D contribution calendar and top languages">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Tejaswini-Gujjeti/Tejaswini-Gujjeti/output/snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake.svg" width="100%" alt="Snake tracing my GitHub contributions">
 </picture>
 
-</div>
+**Let’s connect** · [tejaswinigujjeti2005@gmail.com](mailto:tejaswinigujjeti2005@gmail.com) · [Portfolio](https://tejaswinigujjetiportfolio-xmic.vercel.app/)
 
-<div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Footer">
-</div>
+<img src="assets/footer.svg" width="100%" alt="">
