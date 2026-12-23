@@ -1,104 +1,91 @@
-<img src="assets/header.svg" width="100%" alt="Tejaswini Gujjeti | Python Full Stack Developer">
+<img src="assets/header.svg" width="100%" alt="Tejaswini Gujjeti | Python Full Stack Developer | Hyderabad, Telangana, India">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6641c1?style=for-the-badge)](https://tejaswinigujjetiportfolio-xmic.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-344bb1?style=for-the-badge)](https://linkedin.com/in/tejaswini-gujjeti) [![GitHub](https://img.shields.io/badge/GitHub-086887?style=for-the-badge)](https://github.com/Tejaswini-Gujjeti) [![Email](https://img.shields.io/badge/Email-6641c1?style=for-the-badge)](mailto:tejaswinigujjeti2005@gmail.com) [![Resume](https://img.shields.io/badge/Resume-344bb1?style=for-the-badge)](https://drive.google.com/file/d/10D59NqWkcRZlqCZJ8NfdhHZXVe5fqDfe/view?usp=sharing)
+<p align="center">
+  <a href="https://tejaswinigujjetiportfolio-xmic.vercel.app/"><img alt="Portfolio" src="assets/portfolio.svg"></a>
+  <a href="https://linkedin.com/in/tejaswini-gujjeti"><img alt="LinkedIn" src="assets/linkedin.svg"></a>
+  <a href="mailto:tejaswinigujjeti2005@gmail.com"><img alt="Email" src="assets/email.svg"></a>
+  <a href="https://github.com/Tejaswini-Gujjeti"><img alt="GitHub" src="assets/github.svg"></a>
+  <a href="https://drive.google.com/file/d/10D59NqWkcRZlqCZJ8NfdhHZXVe5fqDfe/view?usp=sharing"><img alt="Resume" src="assets/resume.svg"></a>
+</p>
 
-<img align="right" width="19%" src="assets/profile.webp" alt="Tejaswini Gujjeti">
-
-## Python Full Stack Developer
-
-I build applications for everyday work, from tracking a tailor’s orders to finding the code behind a feature. I’m especially interested in backend development, generative AI and retrieval-augmented generation (RAG).
-
-**2026 B.Tech CSE (IoT)** · CGPA 9.20/10<br>
-Malla Reddy Engineering College for Women · Hyderabad
-
-<br clear="right">
-
-<img src="assets/divider.svg" width="100%" alt="">
+## About
+<img src="assets/terminal.svg" width="100%" alt="Tejaswini Gujjeti, 2026 B.Tech CSE (IoT) graduate from Malla Reddy Engineering College for Women, CGPA 9.21. Open to Python full stack development opportunities. Interests include backend engineering, generative AI, RAG and scalable web applications.">
 
 ## Featured projects
 
-### RepoLens AI
+### 01 / RepoLens AI
 
-<a href="https://repolens-ai-nu.vercel.app"><img align="right" width="34%" src="assets/lens.webp" alt="RepoLens AI preview"></a>
+Ask questions about a public GitHub repository and trace answers to source files. The FastAPI backend retrieves relevant code through vector search before Gemini generates a response.
 
-Ask a question about a GitHub repository and follow the citations back to the source. RepoLens searches code chunks using Gemini embeddings stored in PostgreSQL.
+![React](https://img.shields.io/badge/React-4338ca?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-62369c?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-105679?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-4338ca?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini%20API-62369c?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-105679?style=flat-square)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-6641c1?style=flat-square) ![React](https://img.shields.io/badge/React-344bb1?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-086887?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-6641c1?style=flat-square)
-
-**[Live demo](https://repolens-ai-nu.vercel.app)** · [Source code](https://github.com/Tejaswini-Gujjeti/RepoLensAI)
-
-<br clear="right">
-
-### TailorDesk
-
-<a href="https://tailor-desk-six.vercel.app"><img align="right" width="34%" src="assets/desk.webp" alt="TailorDesk preview"></a>
-
-Tailors can look up a customer’s measurements, track stitching orders and see the balance due after each payment.
-
-![Django](https://img.shields.io/badge/Django-6641c1?style=flat-square) ![DRF](https://img.shields.io/badge/DRF-344bb1?style=flat-square) ![React](https://img.shields.io/badge/React-086887?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6641c1?style=flat-square)
-
-**[Live demo](https://tailor-desk-six.vercel.app)** · [Source code](https://github.com/Tejaswini-Gujjeti/TailorDesk)
-
-<br clear="right">
-
-### CampusConnect
-
-<a href="https://campus-connect-tan-three.vercel.app"><img align="right" width="34%" src="assets/campus.webp" alt="CampusConnect preview"></a>
-
-Students can request items from classmates and arrange exchanges through private messages without sharing contact details.
-
-![React](https://img.shields.io/badge/React-6641c1?style=flat-square) ![DRF](https://img.shields.io/badge/DRF-344bb1?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-086887?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-6641c1?style=flat-square)
-
-**[Live demo](https://campus-connect-tan-three.vercel.app)** · [Source code](https://github.com/Tejaswini-Gujjeti/CampusConnect)
-
-<br clear="right">
-
-### TeamSync
-
-During my **Infosys Springboard internship**, I turned Figma prototypes into responsive React views for students, mentors and administrators. I tested and fixed interfaces for assigning tasks, tracking deadlines and messaging teammates.
-
-![React](https://img.shields.io/badge/React-6641c1?style=flat-square) ![Figma](https://img.shields.io/badge/Figma-344bb1?style=flat-square) ![Git](https://img.shields.io/badge/Git-086887?style=flat-square)
-
-### Job Application Tracker
-
-<a href="https://tejaswini-gujjeti.github.io/job-application-tracker/"><img align="right" width="34%" src="assets/tracker.webp" alt="Job Application Tracker preview"></a>
-
-Track applications from submission to offer, filter by status and keep résumés with the relevant applications in browser storage.
-
-![React](https://img.shields.io/badge/React-6641c1?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-344bb1?style=flat-square) ![IndexedDB](https://img.shields.io/badge/IndexedDB-086887?style=flat-square)
-
-**[Live demo](https://tejaswini-gujjeti.github.io/job-application-tracker/)** · [Source code](https://github.com/Tejaswini-Gujjeti/job-application-tracker)
-
-<br clear="right">
-
+[![Source Code](assets/source.svg)](https://github.com/Tejaswini-Gujjeti/RepoLensAI) [![Live Demo](assets/demo.svg)](https://repolens-ai-nu.vercel.app/)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<img src="assets/code.gif" width="84" align="right" alt="">
+### 02 / TailorDesk
 
-## Technical skills
+Tailoring studios can reuse customer measurements, track orders through delivery and check outstanding balances after each payment.
+
+![React](https://img.shields.io/badge/React-4338ca?style=flat-square) ![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-62369c?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-105679?style=flat-square) ![Neon](https://img.shields.io/badge/Neon-4338ca?style=flat-square)
+
+[![Source Code](assets/source.svg)](https://github.com/Tejaswini-Gujjeti/TailorDesk) [![Live Demo](assets/demo.svg)](https://tailor-desk-six.vercel.app/)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### 03 / CampusConnect
+
+Students can list resources, request items and arrange exchanges in private conversations without sharing phone numbers.
+
+![React](https://img.shields.io/badge/React-4338ca?style=flat-square) ![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-62369c?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-105679?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4338ca?style=flat-square)
+
+[![Source Code](assets/source.svg)](https://github.com/Tejaswini-Gujjeti/CampusConnect) [![Live Demo](assets/demo.svg)](https://campus-connect-tan-three.vercel.app/)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### 04 / TeamSync
+
+Built responsive React views for students, mentors and administrators to assign tasks, track deadlines and exchange messages during the Infosys Springboard internship.
+
+![React](https://img.shields.io/badge/React-4338ca?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-62369c?style=flat-square) ![Express.js](https://img.shields.io/badge/Express.js-105679?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-4338ca?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-62369c?style=flat-square) ![OTP](https://img.shields.io/badge/OTP-105679?style=flat-square)
+
+*Private internship project*
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### 05 / Job Application Tracker
+
+Organize job applications by recruitment stage, filter records and keep the right resume attached to each application in browser storage.
+
+![React](https://img.shields.io/badge/React-4338ca?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-62369c?style=flat-square) ![IndexedDB](https://img.shields.io/badge/IndexedDB-105679?style=flat-square) ![LocalStorage](https://img.shields.io/badge/LocalStorage-4338ca?style=flat-square)
+
+[![Source Code](assets/source.svg)](https://github.com/Tejaswini-Gujjeti/job-application-tracker) [![Live Demo](assets/demo.svg)](https://tejaswini-gujjeti.github.io/job-application-tracker/)
+
+## Technology stack
 
 | Area | Technologies |
-| --- | --- |
-| **Frontend** | <img src="assets/frontend.svg" width="200" alt=""><br>React.js · JavaScript · HTML · CSS · Tailwind CSS |
-| **Backend** | <img src="assets/backend.svg" width="240" alt=""><br>Python · Django · DRF · FastAPI · Node.js · Express |
-| **Databases** | <img src="assets/data.svg" width="160" alt=""><br>PostgreSQL · MySQL · MongoDB · pgvector |
-| **AI** | <img src="assets/ai.svg" width="120" alt=""><br>Generative AI · RAG · Gemini API |
-| **Tools** | <img src="assets/tools.svg" width="160" alt=""><br>Git · GitHub · Postman · VS Code |
-| **Deployment** | <img src="assets/deploy.svg" width="120" alt=""><br>Vercel · Render · Neon |
-
-
-<img src="assets/divider.svg" width="100%" alt="">
+| :--- | :--- |
+| **Languages** | <img src="assets/languages.svg" width="156" alt=""><br>Python, JavaScript, Java, SQL |
+| **Frontend** | <img src="assets/frontend.svg" width="195" alt=""><br>React.js, HTML5, CSS3, Tailwind CSS, Vite |
+| **Backend** | <img src="assets/backend.svg" width="234" alt=""><br>Django, Django REST Framework, FastAPI, Node.js, Express.js, REST APIs |
+| **Databases** | <img src="assets/data.svg" width="234" alt=""><br>PostgreSQL, MySQL, MongoDB, SQLite, Neon, pgvector |
+| **Generative AI** | <img src="assets/ai.svg" width="234" alt=""><br>Gemini API, RAG, LLMs, Embeddings, Vector Search, Prompt Engineering |
+| **Tools & deployment** | <img src="assets/tools.svg" width="234" alt=""><br>Git, GitHub, VS Code, Postman, Vercel, Render |
+| **Authentication** | <img src="assets/auth.svg" width="117" alt=""><br>JWT, Session Authentication, CSRF |
 
 ## GitHub activity
 
-<img src="assets/activity.svg" width="100%" alt="Public GitHub statistics, weekly activity, 3D contribution calendar and top languages">
+<img src="assets/activity.svg" width="100%" alt="Contributions, streaks, stars, weekly activity, 3D calendar and languages across public repositories">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake.svg" width="100%" alt="Snake tracing my GitHub contributions">
+  <img src="assets/snake.svg" width="100%" alt="Contribution snake">
 </picture>
 
-**Let’s connect** · [tejaswinigujjeti2005@gmail.com](mailto:tejaswinigujjeti2005@gmail.com) · [Portfolio](https://tejaswinigujjetiportfolio-xmic.vercel.app/)
+<img src="assets/footer.svg" width="100%" alt="Always learning. Always building.">
 
-<img src="assets/footer.svg" width="100%" alt="">
+<p align="center">
+  <a href="https://tejaswinigujjetiportfolio-xmic.vercel.app/"><img alt="Portfolio" src="assets/portfolio.svg"></a>
+  <a href="https://linkedin.com/in/tejaswini-gujjeti"><img alt="LinkedIn" src="assets/linkedin.svg"></a>
+  <a href="mailto:tejaswinigujjeti2005@gmail.com"><img alt="Email" src="assets/email.svg"></a>
+</p>

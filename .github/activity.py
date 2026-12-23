@@ -1,4 +1,5 @@
 import json
+from html import escape
 import os
 import re
 from collections import Counter
@@ -27,9 +28,9 @@ for count in counts:
 
 repos = json.loads(fetch(f"https://api.github.com/users/{user}/repos?per_page=100"))
 languages = Counter(r["language"] for r in repos if r["language"] and not r["fork"])
-colors = ["#2b3457", "#7155d9", "#536fff", "#399de8", "#49e7ee"]
+colors = ["#2b3457", "#A855F7", "#6366F1", "#399de8", "#22D3EE"]
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" font-family="Verdana,sans-serif" fill="#edf6ff">',
-       '<rect width="1000" height="548" rx="20" fill="#101632"/>']
+       '<rect width="1000" height="548" rx="20" fill="#0D1117"/>']
 
 
 def label(x, y, value, size=21, color="#edf6ff"):
@@ -49,16 +50,16 @@ points = " ".join(f"{52+i*17},{232-72*v/max(1,max(weeks)):.1f}" for i, v in enum
 svg.append(f'<polyline points="{points}" fill="none" stroke="#52daff" stroke-width="4" stroke-linejoin="round"/>')
 for i, (_, level, _) in enumerate(days):
     week, day = divmod(i, 7)
-    x, y = 96 + week*16 - day*9, 302 + day*14 - week*0.45
+    x, y = 100 + week*16 - day*9, 302 + day*14 - week*0.45
     h = 3 + int(level)*11
-    svg.append(f'<g transform="translate({x} {y})" fill="{colors[int(level)]}">'
-               f'<path d="M0 0l15 3v{h}l-15 -3Z" opacity=".72"/>'
+    svg.append(f'<g transform="translate({x} {y-h})" fill="{colors[int(level)]}">'
+               f'<path d="M-8 10l15 3v{h}l-15 -3Z" opacity=".72"/>'
                f'<path d="M15 3l-8 10v{h}l8 -10Z" opacity=".45"/>'
                '<path d="M0 0l15 3 -8 10 -15 -3Z"/>')
     if int(level):
         svg.append(f'<animate attributeName="opacity" values="1;.48;1" begin="{week*.08:.2f}s" dur="6s" repeatCount="indefinite"/>')
     svg.append("</g>")
-label(35, 471, "Top languages by primary language of original public repositories", 19, "#b5c4ff")
+label(35, 471, "Primary languages by public repository count (excluding forks)", 19, "#b5c4ff")
 for i, (lang, n) in enumerate(languages.most_common(4)):
-    label(35+i*240, 514, f"{lang}  {n}", 21, colors[4-i//2])
+    label(35+i*240, 514, f"{escape(lang)}  {n}", 21, colors[4-i//2])
 Path("assets/activity.svg").write_text("\n".join(svg) + "\n</svg>\n", encoding="utf-8")
