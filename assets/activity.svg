@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" font-family="Verdana,sans-serif" fill="#edf6ff">
 <rect width="1000" height="460" rx="20" fill="#0D1117"/>
 <text x="35" y="43" font-size="20" fill="#b5c4ff">Contributions</text>
-<text x="35" y="89" font-size="36" fill="#edf6ff">55</text>
+<text x="35" y="89" font-size="36" fill="#edf6ff">56</text>
 <text x="231" y="43" font-size="20" fill="#b5c4ff">Streak (days)</text>
 <text x="231" y="89" font-size="36" fill="#edf6ff">1</text>
 <text x="427" y="43" font-size="20" fill="#b5c4ff">Best streak</text>
@@ -765,7 +765,7 @@
 </g>
 <g transform="translate(914 232.6)" fill="#2b3457"><path d="M-8 10l15 3v3l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v3l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
 </g>
-<g transform="translate(905 235.6)" fill="#A855F7"><path d="M-8 10l15 3v14l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v14l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
+<g transform="translate(905 224.6)" fill="#6366F1"><path d="M-8 10l15 3v25l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v25l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
 <animate attributeName="opacity" values="1;.48;1" begin="4.16s" dur="6s" repeatCount="indefinite"/>
 </g>
 <text x="35" y="391" font-size="19" fill="#b5c4ff">Top languages by original repository count</text>
