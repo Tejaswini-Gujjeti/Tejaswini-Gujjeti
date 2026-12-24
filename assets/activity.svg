@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" font-family="Verdana,sans-serif" fill="#edf6ff">
 <rect width="1000" height="460" rx="20" fill="#0D1117"/>
 <text x="35" y="43" font-size="20" fill="#b5c4ff">Contributions</text>
-<text x="35" y="89" font-size="36" fill="#edf6ff">56</text>
+<text x="35" y="89" font-size="36" fill="#edf6ff">59</text>
 <text x="231" y="43" font-size="20" fill="#b5c4ff">Streak (days)</text>
-<text x="231" y="89" font-size="36" fill="#edf6ff">1</text>
+<text x="231" y="89" font-size="36" fill="#edf6ff">0</text>
 <text x="427" y="43" font-size="20" fill="#b5c4ff">Best streak</text>
 <text x="427" y="89" font-size="36" fill="#edf6ff">4</text>
 <text x="623" y="43" font-size="20" fill="#b5c4ff">Public repos</text>
@@ -11,7 +11,7 @@
 <text x="819" y="43" font-size="20" fill="#b5c4ff">Stars</text>
 <text x="819" y="89" font-size="36" fill="#edf6ff">7</text>
 <text x="35" y="139" font-size="22" fill="#edf6ff">Contribution calendar</text>
-<text x="530" y="139" font-size="18" fill="#b5c4ff">2025-12-21   /   2026-12-23</text>
+<text x="530" y="139" font-size="18" fill="#b5c4ff">2025-12-21   /   2026-12-24</text>
 <g transform="translate(100 228.0)" fill="#2b3457"><path d="M-8 10l15 3v3l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v3l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
 </g>
 <g transform="translate(91 242.0)" fill="#2b3457"><path d="M-8 10l15 3v3l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v3l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
@@ -765,8 +765,10 @@
 </g>
 <g transform="translate(914 232.6)" fill="#2b3457"><path d="M-8 10l15 3v3l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v3l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
 </g>
-<g transform="translate(905 224.6)" fill="#6366F1"><path d="M-8 10l15 3v25l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v25l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
+<g transform="translate(905 213.6)" fill="#399de8"><path d="M-8 10l15 3v36l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v36l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
 <animate attributeName="opacity" values="1;.48;1" begin="4.16s" dur="6s" repeatCount="indefinite"/>
+</g>
+<g transform="translate(896 260.6)" fill="#2b3457"><path d="M-8 10l15 3v3l-15 -3Z" opacity=".72"/><path d="M15 3l-8 10v3l8 -10Z" opacity=".45"/><path d="M0 0l15 3 -8 10 -15 -3Z"/>
 </g>
 <text x="35" y="391" font-size="19" fill="#b5c4ff">Top languages by original repository count</text>
 <text x="35" y="434" font-size="21" fill="#22D3EE">JavaScript  6</text>
